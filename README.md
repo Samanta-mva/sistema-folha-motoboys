@@ -100,9 +100,10 @@ Na aba **Actions** deste repositório, execute o workflow **`Gerar Executavel Wi
 ![Tela de Motoboys Fixos](assets/imagem3.png)
 
 ### Tela de Motoboys Extras
-![Tela de Motoboys Extras](assets/imagem4.png)
+![Tela de Motoboys Extras](assets/imagem2.png)
 
 ### Histórico e Fechamento Semanal
+![Histórico e Fechamento Semanal](assets/imagem4.png)
 ![Histórico e Fechamento Semanal](assets/imagem5.png)
 
 ### Comprovante / Relatório Gerado (80mm)
