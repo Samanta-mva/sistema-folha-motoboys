@@ -95,4 +95,15 @@ Na aba **Actions** deste repositório, execute o workflow **`Gerar Executavel Wi
 
 ## 📸 Demonstração
 
-> *(Dica: após testar na empresa com dados fictícios, adicione aqui 2 prints — um da tela de fechamento e outro do comprovante gerado — criando uma pasta `assets/` no repositório e referenciando com `![Tela Principal](assets/tela_principal.png)`.)*
+### Tela de Motoboys Fixos
+![Tela de Motoboys Fixos](assets/imagem1.png)
+![Tela de Motoboys Fixos](assets/imagem3.png)
+
+### Tela de Motoboys Extras
+![Tela de Motoboys Extras](assets/imagem4.png)
+
+### Histórico e Fechamento Semanal
+![Histórico e Fechamento Semanal](assets/imagem5.png)
+
+### Comprovante / Relatório Gerado (80mm)
+![Comprovante Térmico](assets/imagem6.png)
